@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title>new user</title>
+</head>
+<body>
+<form th:action="@{/test/create}" th:object="${user}" method="post">
+
+    <label>Name: </label>
+    <input type="hidden" name="id" th:field="*{id}"/>
+
+    <input type="text" th:field="*{name}"/>
+
+    <label>Email: </label>
+    <input type="text" th:field="*{email}"/>
+
+    <input type="submit" th:value="${user.getId() == null ? 'Create!' : 'Update!'}">
+</form>
+</body>
+</html>
