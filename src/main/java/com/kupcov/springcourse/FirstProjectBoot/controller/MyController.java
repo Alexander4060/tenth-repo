@@ -2,6 +2,7 @@ package com.kupcov.springcourse.FirstProjectBoot.controller;
 
 import com.kupcov.springcourse.FirstProjectBoot.model.User;
 import com.kupcov.springcourse.FirstProjectBoot.service.UserService;
+import com.kupcov.springcourse.FirstProjectBoot.service.UserServiceImpl;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
